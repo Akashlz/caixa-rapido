@@ -26,9 +26,13 @@ R.: O CalcularValorTotal usa return para devolver o resultado do calculo e o col
 ## Checklist
 
 [X] As variáveis globais foram declaradas corretamente, ou há variáveis "sobrando"?
+
 [X] A função de cálculo possui os parâmetros definidos corretamente na sua assinatura?
+
 [X] As operações matemáticas utilizam os parâmetros internos da função, e não as variáveis globais de fora?
+
 [X] O comando Retorne foi utilizado adequadamente?
+
 [X] Os nomes das funções e das variáveis deixam claro qual é a responsabilidade delas?
 
 ## Feedback assertivo
